@@ -1,95 +1,766 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous">
-    <title>HomePage</title>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>CV Muhammad Yusuf Farhani - Portfolio</title>
+  <meta name="description" content="Muhammad Yusuf Farhani - D4 Electronics Engineering with focus on IoT, AI, and Instrumentation.">
+  <meta name="keywords" content="Muhammad Yusuf Farhani, Electronics Engineering, IoT, AI, Computer Vision, UNY">
+
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  
+<style>
+    .profile-container {
+      position: relative;
+      width: 280px; /* Adjust as needed */
+      height: 280px; /* Adjust as needed */
+      border-radius: 50%;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 15px rgba(0, 255, 255, 0.6), /* Initial glow color */
+                  0 0 30px rgba(0, 255, 255, 0.4); /* Larger, softer glow */
+      transition: box-shadow 0.3s ease-in-out;
+    }
+
+    .profile-container:hover {
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.8), /* Brighter on hover */
+                  0 0 50px rgba(0, 255, 255, 0.6); /* Larger, brighter glow on hover */
+    }
+
+    .profile-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; /* Ensures the image covers the circular area */
+      border-radius: 50%;
+    }
+
+    /* Remove the original profile-background if it's no longer needed */
+    .profile-background {
+      display: none;
+    }
+  </style>
 </head>
-<body>
-  <!-- Navigator Setting -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark text-light">
-        <div class="container-fluid">
-          <a class="navbar-brand" href="#">My Journey</a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-          </button>
-          <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-              <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="/">Home</a>
-              </li>
-              <li class="nav-item">
-                <a class="nav-link" href="/about/">About</a>
-              </li>
-              <li class="nav-item dropdown">
-                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                  Other
-                </a>
-                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                  <li><a class="dropdown-item" href="/contact/">Contact</a></li>
-                  <li><a class="dropdown-item" href="/sosmed/">Sosmed</a></li>
-                  <li><hr class="dropdown-divider"></li>
-                  <li><a class="dropdown-item" href="/Gallery/">Gallery</a></li>
-                </ul>
-              </li>
-            </ul>
-            <form class="d-flex">
-              <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
-              <button class="btn btn-outline-light" type="submit">Search</button>
-            </form>
-          </div>
-        </div>
+
+<body class="index-page">
+
+  <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+    <i class="header-toggle d-xl-none bi bi-list"></i>
+
+    <div class="header-container d-flex flex-column align-items-start">
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active"><i class="bi bi-house navicon"></i>Home</a></li>
+          <li><a href="#about"><i class="bi bi-person navicon"></i> About</a></li>
+          <li><a href="#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+          <li><a href="#portfolio"><i class="bi bi-images navicon"></i> Projects</a></li>
+          <li><a href="#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+          <li><a href="#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+          </ul>
       </nav>
-        </div>
-        <div class ="container-fluid bg-dark text-light" style="height: 100vh">
-          <!-- Carousel Image -->
-          <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-indicators">
-              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
-              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
-              <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+
+      <div class="social-links text-center">
+        <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
+      </div>
+
+    </div>
+
+  </header>
+
+  <main class="main">
+
+    <section id="hero" class="hero section">
+
+      <div class="background-elements">
+        <div class="bg-circle circle-1"></div>
+        <div class="bg-circle circle-2"></div>
+      </div>
+
+      <div class="hero-content">
+
+        <div class="container">
+          <div class="row align-items-center">
+
+            <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
+              <div class="hero-text">
+                <h1>Hello!</h1>
+                <h2>I'm Muhammad Yusuf Farhani</h2>
+                <p class="lead"> 4th-Year Electronics Engineering Student focused on <span class="typed" data-typed-items="IoT, AI, and Instrumentation"></span></p>
+                <p class="description">Committed to applying technical competence in building real-time monitoring systems, precise automatic control, and process optimization to support digital transformation in the energy sector.</p>
+
+                <div class="hero-actions">
+                  <a href="#portfolio" class="btn btn-primary">View My Work</a>
+                  <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+
+                <div class="social-links">
+                  <a href="https://linkedin.com/in/myusuffarhani" target="_blank"><i class="bi bi-linkedin"></i></a>
+                </div>
+              </div>
             </div>
-            <div class="carousel-inner">
-              <div class="carousel-item active">
-                <img src="https://cdn.pixabay.com/photo/2020/07/20/12/49/milky-way-5422901_1280.jpg" class="d-block w-100" alt="img1" style="height: 500px;">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Langit Bintang</h5>
-                  
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img src="https://cdn.pixabay.com/photo/2020/09/20/15/56/volcano-5587539_1280.jpg" class="d-block w-100" alt="img2" style="height: 500px;">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Mt.Bromo</h5>
-                  
-                </div>
-              </div>
-              <div class="carousel-item">
-                <img src="https://cdn.pixabay.com/photo/2018/10/28/09/56/mountains-3778244_1280.jpg" class="d-block w-100" alt="img3" style="height: 500px;">
-                <div class="carousel-caption d-none d-md-block">
-                  <h5>Mt.Merbabu</h5>
-            
+
+            <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+              <div class="hero-visual">
+                <div class="profile-container">
+                  <img src="assets/img/profile/profile-2.webp" alt="Muhammad Yusuf Farhani" class="profile-image">
                 </div>
               </div>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
-              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
-              <span class="carousel-control-next-icon" aria-hidden="true"></span>
-              <span class="visually-hidden">Next</span>
-            </button>
+
           </div>
-          <!-- End of carousel image -->
-          <div class="row text-center align-items-center mt-4">
-            <div class="col-12 ">
-              <img src="Sources/image-removebg-preview.png" height="150" width="150"> 
-             <h5 class="mt-2">Merbabu Trip</h5> 
-            </div>
         </div>
       </div>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
-</body>
+
+    </section><section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="200">
+            <div class="profile-card">
+              <div class="profile-header">
+                <div class="profile-image">
+                  <img src="assets/img/profile/profile-square-3.webp" alt="Profile Image" class="img-fluid">
+                </div>
+                <div class="profile-badge">
+                  <i class="bi bi-check-circle-fill"></i>
+                </div>
+              </div>
+
+              <div class="profile-content">
+                <h3>Muhammad Yusuf Farhani</h3>
+                <p class="profession"> Staff of HoDS Computer Vision | PT. Data Sorcerers Indonesia</p>
+
+                <div class="contact-links">
+                  <a href="mailto:yusufrhn7@gmail.com" class="contact-item">
+                    <i class="bi bi-envelope"></i>
+                    yusufrhn7@gmail.com
+                  </a>
+                  <a href="tel:+62895423046976" class="contact-item">
+                    <i class="bi bi-telephone"></i>
+                    +62 895-4230-46976
+                  </a>
+                  <a href="#" class="contact-item">
+                    <i class="bi bi-geo-alt"></i>
+                    Yogyakarta, Indonesia
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7" data-aos="fade-left" data-aos-delay="300">
+            <div class="about-content">
+              <div class="section-header">
+                <span class="badge-text">Get to Know Me</span>
+                <h2>Electronics Engineering Student Focused on Smart Innovation</h2>
+              </div>
+
+              <div class="description">
+                <p>
+                  A D4 Electronics Engineering student in the 5th semester, focused on the integration of Instrumentation Systems, Internet of Things (IoT), and Artificial Intelligence (AI) to create smart and efficient industrial solutions.
+                </p>
+                <p>
+                  Experienced in designing sensor-based data acquisition systems, developing algorithms for predictive analysis, and implementing autonomous robotics. Committed to building reliable real-time monitoring and automatic control systems in the energy sector.
+                </p>
+              </div>
+
+              <div class="details-grid">
+                <div class="detail-row">
+                  <div class="detail-item">
+                    <span class="detail-label">Education</span>
+                    <span class="detail-value">Applied Bachelor of Electronics Engineering, UNY</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">GPA</span>
+                    <span class="detail-value">3.66/4.00</span>
+                  </div>
+                </div>
+                <div class="detail-row">
+                  <div class="detail-item">
+                    <span class="detail-label">Key Focus</span>
+                    <span class="detail-value">Instrumentation, IoT, AI, Control Systems</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Current Role</span>
+                    <span class="detail-value">Staff of HoDS Computer Vision | PT. Data Sorcerers Indonesia</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-section">
+                <a href="#" class="btn btn-primary">
+                  <i class="bi bi-download"></i>
+                  Download Resume (PDF)
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                  <i class="bi bi-chat-dots"></i>
+                  Let's Talk
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><section id="stats" class="stats section light-background">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row justify-content-center">
+          <div class="col-lg-10">
+            <div class="stats-wrapper">
+              <div class="stats-item" data-aos="zoom-in" data-aos-delay="150">
+                <div class="icon-wrapper">
+                  <i class="bi bi-emoji-smile"></i>
+                </div>
+                <span data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1" class="purecounter"></span>
+                <p>Major Projects</p>
+              </div><div class="stats-item" data-aos="zoom-in" data-aos-delay="200">
+                <div class="icon-wrapper">
+                  <i class="bi bi-journal-richtext"></i>
+                </div>
+                <span data-purecounter-start="0" data-purecounter-end="10" data-purecounter-duration="1" class="purecounter"></span>
+                <p>Certificates & Awards</p>
+              </div><div class="stats-item" data-aos="zoom-in" data-aos-delay="250">
+                <div class="icon-wrapper">
+                  <i class="bi bi-headset"></i>
+                </div>
+                <span data-purecounter-start="0" data-purecounter-end="1000" data-purecounter-duration="1" class="purecounter"></span>
+                <p>Hours of Research & Dev</p>
+              </div><div class="stats-item" data-aos="zoom-in" data-aos-delay="300">
+                <div class="icon-wrapper">
+                  <i class="bi bi-people"></i>
+                </div>
+                <span data-purecounter-start="0" data-purecounter-end="3" data-purecounter-duration="1" class="purecounter"></span>
+                <p>Organizations Led/Joined</p>
+              </div></div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><section id="skills" class="skills section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Technical & Soft Skills</h2>
+        <p>Expertise focused on integrating hardware, software, and artificial intelligence.</p>
+      </div><div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="skills-category" data-aos="fade-up" data-aos-delay="200">
+              <h3>Programming & Data (Hard Skills)</h3>
+              <div class="skills-animation">
+                
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <h4>Programming Languages (C++, Python, SQL)</h4>
+                    <span class="skill-percentage">85%</span>
+                  </div>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <div class="skill-tooltip">C++, Python, SQL (MySQL, Big Query)</div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <h4>AI and Data (Computer Vision, ML, Data Analysis)</h4>
+                    <span class="skill-percentage">80%</span>
+                  </div>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <div class="skill-tooltip">Computer Vision, Machine Learning, Data Analysis, Data Visualization</div>
+                </div>
+                
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <h4>Embedded Systems</h4>
+                    <span class="skill-percentage">75%</span>
+                  </div>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <div class="skill-tooltip">Embedded System for IoT applications</div>
+                </div>
+
+              </div>
+            </div></div>
+
+          <div class="col-lg-6">
+            <div class="skills-category" data-aos="fade-up" data-aos-delay="300">
+              <h3>IoT & Electronics (Hard Skills)</h3>
+              <div class="skills-animation">
+
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <h4>IoT & Cloud Computing</h4>
+                    <span class="skill-percentage">85%</span>
+                  </div>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <div class="skill-tooltip">Internet of Things, Edge Computing, Cloud Computing</div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <h4>Instrumentation & Control Systems (PLC)</h4>
+                    <span class="skill-percentage">80%</span>
+                  </div>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <div class="skill-tooltip">Control Systems, PLC, Instrumentation</div>
+                </div>
+
+                <div class="skill-item">
+                  <div class="d-flex justify-content-between align-items-center">
+                    <h4>PCB Design & Prototyping</h4>
+                    <span class="skill-percentage">70%</span>
+                  </div>
+                  <div class="progress">
+                    <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                  </div>
+                  <div class="skill-tooltip">Soldering, PCB Design, Electronics Prototype</div>
+                </div>
+              </div>
+            </div></div>
+          
+          <div class="col-lg-12 mt-4">
+             <div class="skills-category" data-aos="fade-up" data-aos-delay="400">
+              <h3>Soft Skills</h3>
+              <p class="description">Leadership, Project Management, Communication, Problem Solving, Adaptability.</p>
+             </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section><section id="resume" class="resume section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Resume</h2>
+        <p>Summary of Education, Professional Experience, Organization, and Certifications.</p>
+      </div><div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-4">
+          <div class="col-lg-4">
+            <div class="resume-side" data-aos="fade-right" data-aos-delay="100">
+              <div class="profile-img mb-4">
+                <img src="assets/img/profile/profile-square-2.webp" alt="Profile" class="img-fluid rounded">
+              </div>
+
+              <h3>Professional Summary</h3>
+              <p>A D4 Electronics Engineering student in the 5th semester, focused on integrating Instrumentation Systems, IoT, and AI to create smart and efficient industrial solutions. Experienced in Computer Vision, data acquisition system design, and automatic control.</p>
+
+              <h3 class="mt-4">Achievements & Certifications</h3>
+              <div class="resume-section-item">
+                <p><strong>Achievements</strong></p>
+                <ul class="list-unstyled">
+                  <li><i class="bi bi-star me-2"></i> 1st Winner of National Essay Competition - Bytesfest 2025</li>
+                  <li><i class="bi bi-star me-2"></i> Best Pitching INFINITE Study Camp 2025</li>
+                  <li><i class="bi bi-star me-2"></i> Best Staff Human Resource - Volunteer Jiwa Pemuda Batch 6</li>
+                </ul>
+              </div>
+              
+              <div class="resume-section-item mt-3">
+                <p><strong>Certifications</strong></p>
+                <ul class="list-unstyled">
+                  <li><i class="bi bi-check-circle me-2"></i> Certificate Competency - Project Based Internship Big Data Analytics (Rakamin x PT. Kimia Farma)</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8 ps-4 ps-lg-5">
+            <div class="resume-section" data-aos="fade-up">
+              <h3><i class="bi bi-mortarboard me-2"></i>Education</h3>
+
+              <div class="resume-item">
+                <h4>Applied Bachelor of Electronics Engineering</h4>
+                <h5>August 2023 - Present</h5>
+                <p class="company"><i class="bi bi-building"></i> Yogyakarta State University (UNY)</p>
+                <p>
+                  GPA: 3.66/4.00. Relevant courses: Instrumentation, IoT, Control Systems, Artificial Intelligence, PLC, Telemetry. Teaching assistant for Measurement and Instrument Practice course.
+                </p>
+              </div>
+            </div>
+
+            <div class="resume-section" data-aos="fade-up" data-aos-delay="100">
+              <h3><i class="bi bi-briefcase me-2"></i>Professional & Organizational Experience</h3>
+
+              <div class="resume-item">
+                <h4>Staff of HoDS Computer Vision</h4>
+                <h5>May 2025 - Present</h5>
+                <p class="company"><i class="bi bi-building"></i> PT. Data Sorcerers Indonesia</p>
+                <ul>
+                  <li>Conducted research and experiments on developing **computer vision** models for visual data analysis.</li>
+                  <li>Performed data preprocessing and annotation for model training datasets.</li>
+                  <li>Actively collaborated on the model training, evaluation, and deployment processes.</li>
+                </ul>
+              </div>
+
+              <div class="resume-item">
+                <h4>Staff Human Resources (Training & Development)</h4>
+                <h5>May - July 2025</h5>
+                <p class="company"><i class="bi bi-people"></i> Volunteer Jiwa Pemuda Batch 6</p>
+                <ul>
+                  <li>Fully responsible for the Training and Development division, including designing and organizing soft skill training sessions.</li>
+                  <li>Conducted performance evaluations by assessing each division's KPI (Key Performance Indicator).</li>
+                </ul>
+              </div>
+              
+              <div class="resume-item">
+                <h4>Vice Chairman</h4>
+                <h5>April 2022 - 2025</h5>
+                <p class="company"><i class="bi bi-people"></i> FORMISPA CILACAP</p>
+                <ul>
+                  <li>Led the coordination of the management in executing the organization's work programs.</li>
+                  <li>Acted as a liaison between central and regional boards to ensure alignment of vision and agenda.</li>
+                </ul>
+              </div>
+            </div>
+            
+            <div class="resume-section" data-aos="fade-up" data-aos-delay="200">
+              <h3><i class="bi bi-code-slash me-2"></i>Projects Overview</h3>
+
+              <div class="resume-item">
+                <h4>GreenSight (AI/IoT)</h4>
+                <p>Developed solar-powered automatic blower control and early disease detection using AI vision for agriculture.</p>
+              </div>
+              <div class="resume-item">
+                <h4>RoboSight (AI/Robotics)</h4>
+                <p>Implemented AI and robotic actuators for autonomous, real-time plant disease screening.</p>
+              </div>
+              <p class="text-muted mt-3"><a href="#portfolio">View all projects with details in the Projects section below.</a></p>
+            </div>
+            
+          </div>
+        </div>
+
+      </div>
+
+    </section><section id="portfolio" class="portfolio section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Projects</h2>
+        <p>A showcase of my major projects and research focusing on AI, IoT, and Electronics.</p>
+      </div><div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <div class="row">
+            <div class="col-lg-3 filter-sidebar">
+              <div class="filters-wrapper" data-aos="fade-right" data-aos-delay="150">
+                <ul class="portfolio-filters isotope-filters">
+                  <li data-filter="*" class="filter-active">All Projects</li>
+                  <li data-filter=".filter-ai">AI & Vision</li>
+                  <li data-filter=".filter-iot">IoT & Control</li>
+                  <li data-filter=".filter-data">Data Analysis</li>
+                  <li data-filter=".filter-embedded">Embedded</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="col-lg-9">
+              <div class="row gy-4 portfolio-container isotope-container" data-aos="fade-up" data-aos-delay="200">
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-ai filter-iot filter-embedded">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio/project-greensight.webp" class="img-fluid" alt="GreenSight Project" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">AI, IoT, & Embedded</span>
+                        <h4>GreenSight: Automatic Blower Control</h4>
+                        <div class="portfolio-links">
+                          <a href="assets/img/portfolio/project-greensight.webp" class="glightbox" title="GreenSight"><i class="bi bi-plus-lg"></i></a>
+                          <a href="greensight-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-ai filter-embedded">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio/project-robosight.webp" class="img-fluid" alt="RoboSight Project" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">AI & Robotics</span>
+                        <h4>RoboSight: AI Plant Disease Detection</h4>
+                        <div class="portfolio-links">
+                          <a href="assets/img/portfolio/project-robosight.webp" class="glightbox" title="RoboSight"><i class="bi bi-plus-lg"></i></a>
+                          <a href="robosight-details.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-ai">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio/project-face.webp" class="img-fluid" alt="Face Detection Project" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">Computer Vision</span>
+                        <h4>Face Detection System</h4>
+                        <div class="portfolio-links">
+                          <a href="assets/img/portfolio/project-face.webp" class="glightbox" title="Face Detection"><i class="bi bi-plus-lg"></i></a>
+                          <a href="facedetection.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-iot filter-data">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio/project-cloud.webp" class="img-fluid" alt="Cloud Computing Project" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">Cloud Computing</span>
+                        <h4>Cloud Computing Infrastructure</h4>
+                        <div class="portfolio-links">
+                          <a href="assets/img/portfolio/project-cloud.webp" class="glightbox" title="Cloud Computing"><i class="bi bi-plus-lg"></i></a>
+                          <a href="cloudcomputing.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-ai filter-embedded">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio/project-fuzzy.webp" class="img-fluid" alt="Fuzzy Logic Project" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">AI & Control</span>
+                        <h4>Fuzzy Logic Controller Robot</h4>
+                        <div class="portfolio-links">
+                          <a href="assets/img/portfolio/project-fuzzy.webp" class="glightbox" title="Fuzzy Logic"><i class="bi bi-plus-lg"></i></a>
+                          <a href="fuzzylogic.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-data">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio/project-kimiafarma.webp" class="img-fluid" alt="Kimia Farma Analysis" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">Data Analysis</span>
+                        <h4>Business Analysis: Kimia Farma</h4>
+                        <div class="portfolio-links">
+                          <a href="assets/img/portfolio/project-kimiafarma.webp" class="glightbox" title="Kimia Farma"><i class="bi bi-plus-lg"></i></a>
+                          <a href="kimiafarma.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-iot filter-embedded">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio/project-fishfeeder.webp" class="img-fluid" alt="Smart Fish Feeder" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">IoT & Control</span>
+                        <h4>Smart Fish Feeder System</h4>
+                        <div class="portfolio-links">
+                          <a href="assets/img/portfolio/project-fishfeeder.webp" class="glightbox" title="Smart Fish Feeder"><i class="bi bi-plus-lg"></i></a>
+                          <a href="smartfish.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-lg-6 col-md-6 portfolio-item isotope-item filter-ai filter-data">
+                  <div class="portfolio-wrap">
+                    <img src="assets/img/portfolio/project-classification.webp" class="img-fluid" alt="Classification Project" loading="lazy">
+                    <div class="portfolio-info">
+                      <div class="content">
+                        <span class="category">Machine Learning</span>
+                        <h4>Classification Model Project</h4>
+                        <div class="portfolio-links">
+                          <a href="assets/img/portfolio/project-classification.webp" class="glightbox" title="Classification Project"><i class="bi bi-plus-lg"></i></a>
+                          <a href="klasifikasi.html" title="More Details"><i class="bi bi-arrow-right"></i></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div></div></div>
+          </div>
+
+        </div>
+
+      </div>
+
+    <section id="contact" class="contact section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contact</h2>
+        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+      </div><div class="container">
+
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5">
+            <div class="info-box">
+              <h3>Contact Info</h3>
+              <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+
+              <div class="info-item">
+                <div class="icon-box">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div class="content">
+                  <h4>Location</h4>
+                  <p>Special Region of Yogyakarta, Indonesia</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="icon-box">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="content">
+                  <h4>Phone Number</h4>
+                  <p>(+62)895-4230-46976</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="icon-box">
+                  <i class="bi bi-envelope"></i>
+                </div>
+                <div class="content">
+                  <h4>Email Address</h4>
+                  <p>yusufrhn7@gmail.com</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="contact-form">
+              <h3>Get In Touch</h3>
+              <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+
+              <form action="forms/contact.php" method="post" class="php-email-form">
+                <div class="row gy-4">
+
+                  <div class="col-md-6">
+                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  </div>
+
+                  <div class="col-md-6 ">
+                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  </div>
+
+                  <div class="col-12">
+                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                  </div>
+
+                  <div class="col-12">
+                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <div class="loading">Loading</div>
+                    <div class="error-message"></div>
+                    <div class="sent-message">Your message has been sent. Thank you!</div>
+
+                    <button type="submit" class="btn">Send Message</button>
+                  </div>
+
+                </div>
+              </form>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section></main>
+
+  <footer id="footer" class="footer position-relative">
+
+    <div class="container">
+      <div class="copyright text-center ">
+        <p>© <span>Copyright</span> <strong class="px-1 sitename">iPortfolio</strong> <span>All Rights Reserved</span></p>
+      </div>
+      <div class="credits">
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <div id="preloader"></div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/typed.js/typed.umd.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      "use strict";
+
+      let statsSection = document.querySelector('#stats');
+      
+      if (statsSection) {
+        new Waypoint({
+          element: statsSection,
+          handler: function(direction) {
+            // Inisialisasi Ulang PureCounter saat section terlihat
+            // Ini akan membuat angka bergerak dari 0 lagi
+            new PureCounter();
+            // Hancurkan waypoint ini agar tidak berjalan berulang kali
+            this.destroy();
+          },
+          offset: '80%' // Memicu saat 80% dari elemen terlihat di layar
+        });
+      }
+    });
+  </script>
+  </body>
+
 </html>
