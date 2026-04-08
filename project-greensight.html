@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>GreenSight: Solar-Powered Smart Greenhouse – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="GreenSight: Solar-powered smart greenhouse with AI Vision for plant disease detection and automated blower control.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">GreenSight: Solar-Powered Smart Greenhouse | AI Vision, IoT, Solar, ESP32</h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">GreenSight</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-greensight.png" alt="GreenSight Smart Greenhouse"
+                    class="project-hero-img" data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Developed an automatic solar-powered blower control system and early plant disease detection
+                        using AI Vision for a smart agricultural environment. Integrated a solar energy management
+                        system and tested AI model performance on edge devices for standalone operation without
+                        cloud connectivity.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Smallholder melon farmers face challenges in maintaining optimal growing conditions inside
+                        greenhouses. Manual temperature management is labor-intensive and unreliable. Access to grid
+                        electricity is limited in rural areas, making conventional automated systems impractical.
+                        Additionally, early detection of plant diseases is critical to prevent crop loss, but
+                        traditional visual inspection by farmers is inconsistent and time-consuming.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Research & Engineering Approach</h3>
+                    <p>The project began with field need assessment — surveying farmers to identify critical
+                        environmental parameters affecting melon yield. Based on findings, a closed-loop control
+                        architecture was designed using ESP32 as the central controller, reading temperature and
+                        humidity sensors and activating relay-controlled blowers when thresholds are exceeded.</p>
+                    <p>A solar charge controller was integrated to power the entire system independently from the grid,
+                        ensuring operation in remote agricultural settings. An AI Vision module was developed and
+                        tested on edge hardware to detect plant diseases autonomously without requiring cloud
+                        infrastructure.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>ESP32 microcontroller as the central processing unit</li>
+                        <li>DHT22 temperature & humidity sensors for environmental monitoring</li>
+                        <li>Relay modules controlling blower fan actuators</li>
+                        <li>Solar panel + charge controller + battery for off-grid power</li>
+                        <li>AI Vision module for plant disease detection on edge devices</li>
+                        <li>Solar energy management system for sustainable operation</li>
+                        <li>Threshold-based automatic control logic</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Balancing solar panel capacity with power consumption of actuators</li>
+                        <li>Designing weather-resistant enclosures for outdoor electronics</li>
+                        <li>Validating sensor accuracy in high-humidity greenhouse environments</li>
+                        <li>Optimizing AI model performance for edge device deployment</li>
+                        <li>Translating farmer requirements into engineering specifications</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>Cloud-connected dashboard for remote monitoring</li>
+                        <li>PID or Fuzzy Logic control for smoother temperature regulation</li>
+                        <li>Multi-greenhouse networking with LoRa communication</li>
+                        <li>Expanded disease classification model with more crop varieties</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">AI Vision</span>
+                        <span class="tech-tag">IoT</span>
+                        <span class="tech-tag">Solar Energy</span>
+                        <span class="tech-tag">ESP32</span>
+                        <span class="tech-tag">Edge AI</span>
+                        <span class="tech-tag">Embedded System Design</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Smart Presence System with YOLOv8 – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="Smart attendance system using YOLOv8 face detection for automatic real-time identity verification.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">Smart Presence System with YOLOv8 | YOLOv8, Computer Vision, Python</h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">YOLOv8 Presence</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-yolov8.png" alt="Smart Presence System YOLOv8"
+                    class="project-hero-img" data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Built a smart attendance system based on face detection using the YOLOv8 model for automatic
+                        and real-time identity verification. Optimized model inference performance for high detection
+                        reliability under varying lighting conditions and camera angles.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Fingerprint-based attendance systems suffer from hygiene concerns, false rejections due to wet or
+                        dirty fingers, and queue bottlenecks during peak hours. A contactless vision-based system
+                        eliminates physical contact while maintaining identity verification accuracy.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Engineering Approach</h3>
+                    <p>The system uses YOLOv8n (nano variant) for lightweight, real-time face detection. A custom
+                        dataset was collected and augmented using Roboflow, applying transformations such as brightness
+                        variation, rotation, and blur to simulate diverse real-world conditions. The model was trained
+                        on annotated face images and integrated with OpenCV for live camera feed processing. Inference
+                        performance was optimized to maintain high detection reliability across varying lighting
+                        conditions and camera angles.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>USB/IP camera for live video stream input</li>
+                        <li>YOLOv8n model for face detection inference</li>
+                        <li>OpenCV for frame processing and bounding box rendering</li>
+                        <li>Roboflow for dataset management and augmentation pipeline</li>
+                        <li>Python-based backend for attendance logging</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Achieving reliable detection under variable indoor/outdoor lighting</li>
+                        <li>Optimizing model size for real-time inference on standard hardware</li>
+                        <li>Managing dataset quality and avoiding overfitting with augmentation</li>
+                        <li>Implementing face recognition (identity matching) after detection</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>Anti-spoofing with liveness detection (blink/head movement)</li>
+                        <li>Edge deployment on Raspberry Pi or Jetson Nano</li>
+                        <li>Integration with existing campus attendance management systems</li>
+                        <li>Multi-face simultaneous recognition for crowd scenarios</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">YOLOv8</span>
+                        <span class="tech-tag">Computer Vision</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">Roboflow</span>
+                        <span class="tech-tag">Ultralytics</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

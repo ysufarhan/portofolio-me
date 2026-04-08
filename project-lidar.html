@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>LiDAR Sensor Integration & Visualization (ROS) on Rover Robot – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="LiDAR sensor integration on a rover robot using ROS for real-time environment mapping and point cloud visualization.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">LiDAR Sensor Integration & Visualization (ROS) on Rover Robot | ROS, LiDAR, Python</h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">LiDAR Rover</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-lidar.png" alt="LiDAR Sensor Integration" class="project-hero-img"
+                    data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Integrated a LiDAR sensor on a rover robot platform using Robot Operating System (ROS) for
+                        real-time environment mapping. Developed a point cloud data visualization pipeline for
+                        autonomous navigation and high-precision distance-based obstacle detection.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Autonomous robots need reliable environmental perception for navigation and obstacle avoidance.
+                        Traditional camera-based systems struggle in low-light conditions and lack depth information.
+                        LiDAR provides precise 3D spatial data regardless of lighting conditions, making it ideal for
+                        robust robot navigation.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Engineering Approach</h3>
+                    <p>A 2D LiDAR sensor was mounted on a custom rover chassis and connected to an Nvidia Jetson Nano
+                        running ROS. The LiDAR driver node publishes laser scan data to ROS topics, which are
+                        then consumed by visualization tools. A point cloud data visualization pipeline was developed
+                        for autonomous navigation and high-precision distance-based obstacle detection.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>Nvidia Jetson Nano as the onboard compute unit</li>
+                        <li>2D LiDAR sensor connected via UART/USB</li>
+                        <li>ROS for middleware communication and topic management</li>
+                        <li>LaserScan topic publishing for real-time data streaming</li>
+                        <li>Point cloud visualization pipeline for environment mapping</li>
+                        <li>Obstacle detection module based on high-precision distance data</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Configuring ROS on Jetson Nano ARM architecture</li>
+                        <li>Handling serial communication timing between LiDAR and compute board</li>
+                        <li>Optimizing point cloud rendering for smooth real-time display</li>
+                        <li>Understanding ROS topic architecture and message types</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>SLAM (Simultaneous Localization and Mapping) integration</li>
+                        <li>Autonomous navigation with obstacle avoidance using LiDAR data</li>
+                        <li>Upgrading to 3D LiDAR for richer environmental mapping</li>
+                        <li>Migration to ROS 2 for improved performance</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">ROS</span>
+                        <span class="tech-tag">LiDAR</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Nvidia Jetson Nano</span>
+                        <span class="tech-tag">Point Cloud</span>
+                        <span class="tech-tag">Linux</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

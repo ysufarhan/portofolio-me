@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>RoboSight: AI Plant Disease Detection – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="RoboSight: AI model and robotic actuators for autonomous real-time plant disease screening and automated inspection.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">RoboSight: AI Plant Disease Detection | AI, Robotics, Computer Vision</h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">RoboSight</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-robosight.png" alt="RoboSight AI Plant Disease Detection"
+                    class="project-hero-img" data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Implemented an AI model and robotic actuators for autonomous, real-time plant disease screening.
+                        Integrated a visual detection pipeline with robot movement systems for automated inspection
+                        without human intervention.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Early detection of plant diseases is critical for preventing crop loss in agriculture. Manual
+                        visual inspection by trained personnel is time-consuming, inconsistent, and impractical for
+                        large-scale farming operations. An autonomous robotic system capable of continuously scanning
+                        plants and identifying disease symptoms in real-time can significantly improve detection
+                        rates and reduce response time.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Engineering Approach</h3>
+                    <p>The project combines a computer vision-based disease detection model with a robotic platform
+                        capable of autonomous movement. The AI model was trained on labeled plant disease datasets
+                        to identify various disease symptoms from leaf images captured by an onboard camera. The
+                        visual detection pipeline is integrated with the robot's movement control system, enabling
+                        the robot to autonomously navigate between plants and perform disease screening without
+                        human intervention.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>Camera module for real-time plant image capture</li>
+                        <li>AI/ML model trained for plant disease classification</li>
+                        <li>Computer Vision pipeline for image preprocessing and inference</li>
+                        <li>Robotic actuators for autonomous movement and positioning</li>
+                        <li>Motor control system for navigation between inspection points</li>
+                        <li>Detection result logging and alert system</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Implementation Details</h3>
+                    <p>The disease detection model was trained using transfer learning on a pre-trained convolutional
+                        neural network, fine-tuned with augmented plant disease image datasets. The robot's navigation
+                        system uses waypoint-based path planning to systematically cover the inspection area. At each
+                        waypoint, the robot captures images and processes them through the AI pipeline, flagging any
+                        detected diseases and logging their locations for follow-up action.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Training a robust disease detection model with limited labeled data</li>
+                        <li>Integrating vision processing with real-time robot control loops</li>
+                        <li>Handling variable outdoor lighting conditions for consistent detection</li>
+                        <li>Coordinating camera capture timing with robot movement speed</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>Multi-disease classification with severity grading</li>
+                        <li>Autonomous treatment application (targeted spraying) based on detection</li>
+                        <li>Fleet management for multiple robots covering large areas</li>
+                        <li>Cloud integration for centralized monitoring and analytics</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">AI</span>
+                        <span class="tech-tag">Robotics</span>
+                        <span class="tech-tag">Computer Vision</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Deep Learning</span>
+                        <span class="tech-tag">Motor Control</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

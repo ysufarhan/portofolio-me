@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Smart Fish Pond Monitoring System (LoRa & OTA) – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="Remote fish pond water quality monitoring using ESP32 and LoRa for pH, TDS, and temperature with OTA firmware updates.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">Smart Fish Pond Monitoring System (LoRa & OTA) | ESP32, LoRa, OTA</h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">Smart Fish Pond</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-smartfish.png" alt="Smart Fish Pond Monitoring System"
+                    class="project-hero-img" data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Built a remote fish pond water quality monitoring system using ESP32 and LoRa for independent
+                        monitoring of pH, TDS, and temperature parameters without WiFi infrastructure. Implemented
+                        OTA (Over-The-Air) firmware update functionality for remote system maintenance without
+                        physical intervention.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Traditional aquaculture monitoring relies on short-range Wi-Fi or manual inspection, which is
+                        impractical for large-scale fish ponds spanning several hectares. Connectivity drops,
+                        maintenance requires physical visits, and firmware upgrades involve manual flashing of each
+                        device — leading to significant downtime and operational inefficiency.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Engineering Approach</h3>
+                    <p>The system leverages LoRa modules paired with ESP32 microcontrollers to establish a
+                        long-range, low-power wireless sensor network. Each node collects water quality parameters (pH,
+                        TDS, temperature) and transmits data to a central gateway via LoRa independently without
+                        requiring WiFi infrastructure.</p>
+                    <p>To address firmware maintenance at scale, an OTA update mechanism was integrated, allowing remote
+                        code deployment directly from the dashboard without physical device access.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>Sensor nodes (ESP32 + water quality sensors) deployed at pond locations</li>
+                        <li>LoRa modules for long-range point-to-point communication without WiFi</li>
+                        <li>pH, TDS, and temperature sensors for comprehensive water quality monitoring</li>
+                        <li>Central gateway node aggregating data and publishing via MQTT</li>
+                        <li>OTA firmware pipeline for remote device management without physical intervention</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Implementation Details</h3>
+                    <p>The ESP32 firmware was developed in C++ using the Arduino framework. LoRa communication was
+                        configured with custom packet structures to minimize bandwidth while ensuring data integrity.
+                        The system operates independently of WiFi infrastructure, making it suitable for remote
+                        aquaculture locations. The OTA update system enables remote firmware deployment for
+                        maintenance without requiring physical access to the devices.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Optimizing LoRa transmission parameters (spreading factor, bandwidth) for range vs. data
+                            rate trade-off</li>
+                        <li>Ensuring reliable OTA updates over intermittent network connections</li>
+                        <li>Waterproofing sensor enclosures for outdoor deployment</li>
+                        <li>Managing power consumption for battery-operated sensor nodes</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>Integration of LoRaWAN gateway for scalable multi-node management</li>
+                        <li>Machine learning-based water quality prediction and anomaly detection</li>
+                        <li>Solar-powered sensor nodes for fully autonomous operation</li>
+                        <li>Mobile app for push notifications and remote control</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">ESP32</span>
+                        <span class="tech-tag">LoRa</span>
+                        <span class="tech-tag">OTA Firmware</span>
+                        <span class="tech-tag">pH Sensor</span>
+                        <span class="tech-tag">TDS Sensor</span>
+                        <span class="tech-tag">C++</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

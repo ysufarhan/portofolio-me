@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Fatigue, Fall & Dust Detection System (OHS) – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="Integrated workplace safety monitoring system using ESP32 with PPG, IMU, and dust sensors for fatigue detection, fall detection, and hazardous particle monitoring.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">Fatigue, Fall & Dust Detection System (OHS) | ESP32, PPG, IMU, Dust Sensor
+                </h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">OHS Detection System</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-k3.png" alt="Fatigue Fall Dust Detection System"
+                    class="project-hero-img" data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Built an integrated workplace safety monitoring system using ESP32 with PPG sensor for operator
+                        fatigue detection, IMU for fall detection, and GP dust sensor for hazardous particle monitoring.
+                        Implemented real-time notifications to supervisors as an application of Occupational Health and
+                        Safety (OHS) standards in industrial environments.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Industrial workplaces face significant safety risks from worker fatigue, fall incidents, and
+                        exposure to hazardous airborne particles. Traditional safety monitoring relies on manual
+                        inspections and self-reporting, which are often delayed or inaccurate. An automated, real-time
+                        monitoring system can detect dangerous conditions before incidents occur and immediately alert
+                        supervisors for rapid response.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Engineering Approach</h3>
+                    <p>The system integrates three independent detection modules on a single ESP32 platform. The PPG
+                        (Photoplethysmography) sensor monitors heart rate variability to assess operator fatigue levels.
+                        The IMU (Inertial Measurement Unit) uses accelerometer and gyroscope data to detect sudden falls
+                        based on impact signatures. The GP dust sensor continuously measures airborne particle
+                        concentration to identify hazardous exposure levels. All detection events trigger real-time
+                        notifications to supervisors.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>ESP32 microcontroller as the central processing and communication hub</li>
+                        <li>PPG (Photoplethysmography) sensor for heart rate and fatigue monitoring</li>
+                        <li>IMU (accelerometer + gyroscope) for fall detection via impact analysis</li>
+                        <li>GP dust sensor for airborne hazardous particle concentration monitoring</li>
+                        <li>Real-time notification system for supervisor alerts</li>
+                        <li>Data logging and threshold-based alarm triggering</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Implementation Details</h3>
+                    <p>The fatigue detection algorithm analyzes HRV (Heart Rate Variability) metrics extracted from
+                        the PPG signal, including RMSSD and SDNN parameters. The fall detection algorithm monitors
+                        the resultant acceleration vector for sudden spike-and-freefall patterns characteristic of
+                        fall events. The dust sensor provides continuous PM concentration readings compared against
+                        OHS exposure limit thresholds. All data is processed in real-time on the ESP32 and transmitted
+                        to supervisors when alert conditions are met.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Filtering noise from PPG signals for accurate heart rate extraction</li>
+                        <li>Distinguishing actual falls from normal vigorous movements using IMU data</li>
+                        <li>Calibrating dust sensor readings against reference instruments</li>
+                        <li>Managing concurrent sensor data acquisition on a single ESP32</li>
+                        <li>Understanding OHS standards and appropriate detection thresholds</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>Machine learning-based fatigue classification for higher accuracy</li>
+                        <li>GPS integration for worker location tracking during incidents</li>
+                        <li>Cloud dashboard for historical data analysis and trend monitoring</li>
+                        <li>Wearable form factor optimization for worker comfort</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">ESP32</span>
+                        <span class="tech-tag">PPG Sensor</span>
+                        <span class="tech-tag">IMU</span>
+                        <span class="tech-tag">Dust Sensor</span>
+                        <span class="tech-tag">OHS/K3</span>
+                        <span class="tech-tag">Real-time Notification</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

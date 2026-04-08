@@ -12,40 +12,53 @@
 --------------------------------------------------------------*/
 /* Fonts */
 :root {
-  --default-font: "Roboto",  system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  --heading-font: "Ubuntu",  sans-serif;
-  --nav-font: "Nunito",  sans-serif;
+  --default-font: "Roboto", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", "Liberation Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --heading-font: "Ubuntu", sans-serif;
+  --nav-font: "Nunito", sans-serif;
 }
 
 /* Global Colors - The following color variables are used throughout the website. Updating them here will change the color scheme of the entire website */
-:root { 
-  --background-color: #1f1f1f; /* Background color for the entire website, including individual sections */
-  --default-color: #ffffff; /* Default color used for the majority of the text content across the entire website */
-  --heading-color: #ffffff; /* Color for headings, subheadings and title throughout the website */
-  --accent-color: #ececec; /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
-  --surface-color: #232323; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
-  --contrast-color: #310606; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
+:root {
+  --background-color: #1f1f1f;
+  /* Background color for the entire website, including individual sections */
+  --default-color: #ffffff;
+  /* Default color used for the majority of the text content across the entire website */
+  --heading-color: #ffffff;
+  /* Color for headings, subheadings and title throughout the website */
+  --accent-color: #ececec;
+  /* Accent color that represents your brand on the website. It's used for buttons, links, and other elements that need to stand out */
+  --surface-color: #232323;
+  /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
+  --contrast-color: #310606;
+  /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
 
   /* --- Tambahan untuk Efek Cahaya Mouse --- */
   /* Definisikan gradien cahaya di sini. 
      Posisi at var(...) akan diisi oleh JavaScript.
      Anda bisa mengubah ukuran (600px) atau warna/transparansi (rgba) di sini. */
-  --mouse-spotlight: radial-gradient(
-    circle 600px at var(--mouse-x, -1000px) var(--mouse-y, -1000px),
-    rgba(255, 255, 255, 0.04), /* Ini adalah warna cahaya, sangat halus (putih 4%) */
-    transparent 70% /* Cahaya akan memudar jadi transparan di 70% */
-  );
+  --mouse-spotlight: radial-gradient(circle 600px at var(--mouse-x, -1000px) var(--mouse-y, -1000px),
+      rgba(255, 255, 255, 0.04),
+      /* Ini adalah warna cahaya, sangat halus (putih 4%) */
+      transparent 70%
+      /* Cahaya akan memudar jadi transparan di 70% */
+    );
   /* --- Akhir Tambahan --- */
 }
 
 /* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */
 :root {
-  --nav-color: rgba(236, 236, 236, 0.59);  /* The default color of the main navmenu links */
-  --nav-hover-color: #ffffff; /* Applied to main navmenu links when they are hovered over or active */
-  --nav-mobile-background-color: #393939; /* Used as the background color for mobile navigation menu */
-  --nav-dropdown-background-color: #393939; /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
-  --nav-dropdown-color: #ffffff; /* Used for navigation links of the dropdown items in the navigation menu. */
-  --nav-dropdown-hover-color: #ececec; /* Similar to --nav-hover-color, this color is applied to dropdown navigation links when they are hovered over. */
+  --nav-color: rgba(236, 236, 236, 0.59);
+  /* The default color of the main navmenu links */
+  --nav-hover-color: #ffffff;
+  /* Applied to main navmenu links when they are hovered over or active */
+  --nav-mobile-background-color: #393939;
+  /* Used as the background color for mobile navigation menu */
+  --nav-dropdown-background-color: #393939;
+  /* Used as the background color for dropdown items that appear when hovering over primary navigation items */
+  --nav-dropdown-color: #ffffff;
+  /* Used for navigation links of the dropdown items in the navigation menu. */
+  --nav-dropdown-hover-color: #ececec;
+  /* Similar to --nav-hover-color, this color is applied to dropdown navigation links when they are hovered over. */
 }
 
 /* Color Presets - These classes override global colors when applied to any section or element, providing reuse of the sam color scheme. */
@@ -80,7 +93,8 @@ body {
   /* Terapkan cahaya ke body (untuk hero section) */
   background-image: var(--mouse-spotlight);
   background-repeat: no-repeat;
-  background-attachment: fixed; /* Penting agar gradien tetap di viewport */
+  background-attachment: fixed;
+  /* Penting agar gradien tetap di viewport */
   /* --- Akhir Tambahan --- */
 }
 
@@ -521,7 +535,8 @@ section,
   /* Terapkan juga ke semua section agar efeknya tidak hilang saat scroll */
   background-image: var(--mouse-spotlight);
   background-repeat: no-repeat;
-  background-attachment: fixed; /* Penting agar gradien tetap di viewport */
+  background-attachment: fixed;
+  /* Penting agar gradien tetap di viewport */
   /* --- Akhir Tambahan --- */
 }
 
@@ -2572,4 +2587,340 @@ section,
 --------------------------------------------------------------*/
 .starter-section {
   /* Add your styles here */
+}
+
+/*--------------------------------------------------------------
+# Revamped Projects Section – Thumbnail Grid
+--------------------------------------------------------------*/
+.projects-revamp {
+  padding: 80px 0 60px;
+}
+
+/* ---- Thumbnail Grid ---- */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 24px;
+}
+
+.project-thumb {
+  display: block;
+  text-decoration: none;
+  background: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.35s cubic-bezier(.4, 0, .2, 1),
+    box-shadow 0.35s cubic-bezier(.4, 0, .2, 1),
+    border-color 0.35s ease;
+}
+
+.project-thumb:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4),
+    0 0 0 1px color-mix(in srgb, var(--accent-color), transparent 65%);
+  border-color: color-mix(in srgb, var(--accent-color), transparent 55%);
+  text-decoration: none;
+}
+
+.project-thumb__img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: color-mix(in srgb, var(--surface-color), black 20%);
+}
+
+.project-thumb__img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.project-thumb:hover .project-thumb__img img {
+  transform: scale(1.06);
+}
+
+.project-thumb__title {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  padding: 16px 18px;
+  margin: 0;
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+}
+
+/* ---- Achievements Section ---- */
+.achievements-section {
+  margin-top: 60px;
+}
+
+.achievements-section .section-title {
+  padding-bottom: 40px;
+}
+
+.achievements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 18px;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 18px 22px;
+  background: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 88%);
+  border-radius: 14px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.achievement-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  border-color: color-mix(in srgb, var(--accent-color), transparent 65%);
+}
+
+.achievement-item__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent-color), transparent 85%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.achievement-item__icon i {
+  font-size: 20px;
+  color: var(--accent-color);
+}
+
+.achievement-item__content h4 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 2px;
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+}
+
+.achievement-item__content p {
+  font-size: 13px;
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
+  margin: 0;
+}
+
+/* ---- Collaboration CTA ---- */
+.collab-cta {
+  margin-top: 60px;
+  padding: 40px 48px;
+  border-radius: 20px;
+  background: linear-gradient(135deg,
+      color-mix(in srgb, var(--accent-color), transparent 85%),
+      color-mix(in srgb, var(--surface-color), transparent 20%));
+  border: 1px solid color-mix(in srgb, var(--accent-color), transparent 75%);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.collab-cta__content h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+}
+
+.collab-cta__content p {
+  font-size: 15px;
+  color: color-mix(in srgb, var(--default-color), transparent 25%);
+  margin: 0;
+  max-width: 520px;
+}
+
+.collab-cta__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 32px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 50px;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.collab-cta__btn:hover {
+  background: color-mix(in srgb, var(--accent-color), black 10%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px color-mix(in srgb, var(--accent-color), transparent 60%);
+  color: var(--contrast-color);
+}
+
+.collab-cta__btn i {
+  transition: transform 0.3s ease;
+}
+
+.collab-cta__btn:hover i {
+  transform: translateX(4px);
+}
+
+/* ---- Detail Page Styles ---- */
+.project-detail-section {
+  padding: 40px 0 80px;
+}
+
+.project-detail-section .project-hero-img {
+  width: 100%;
+  max-height: 480px;
+  object-fit: cover;
+  border-radius: 16px;
+  margin-bottom: 40px;
+}
+
+.project-detail-section .detail-block {
+  margin-bottom: 36px;
+}
+
+.project-detail-section .detail-block h3 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+  padding-bottom: 8px;
+  border-bottom: 2px solid color-mix(in srgb, var(--accent-color), transparent 75%);
+  display: inline-block;
+}
+
+.project-detail-section .detail-block p,
+.project-detail-section .detail-block li {
+  font-size: 15px;
+  line-height: 1.8;
+  color: color-mix(in srgb, var(--default-color), transparent 15%);
+}
+
+.project-detail-section .detail-block ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+.project-detail-section .detail-block ul li {
+  padding-left: 22px;
+  position: relative;
+  margin-bottom: 6px;
+}
+
+.project-detail-section .detail-block ul li::before {
+  content: "▹";
+  position: absolute;
+  left: 0;
+  color: var(--accent-color);
+  font-weight: 700;
+}
+
+.project-detail-section .tech-stack-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.project-detail-section .tech-tag {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: color-mix(in srgb, var(--accent-color), transparent 85%);
+  color: var(--accent-color);
+  letter-spacing: 0.3px;
+}
+
+.back-to-projects {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 28px;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 50px;
+  background: var(--surface-color);
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 80%);
+  color: var(--default-color);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-top: 30px;
+}
+
+.back-to-projects:hover {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  border-color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+.back-to-projects i {
+  transition: transform 0.3s ease;
+}
+
+.back-to-projects:hover i {
+  transform: translateX(-4px);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 992px) {
+  .projects-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .collab-cta {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 28px;
+  }
+
+  .collab-cta__content p {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 576px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .achievements-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .collab-cta {
+    padding: 28px 22px;
+  }
+
+  .collab-cta__content h3 {
+    font-size: 20px;
+  }
+
+  .collab-cta__btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .project-thumb__title {
+    font-size: 14px;
+    padding: 14px 16px;
+  }
 }

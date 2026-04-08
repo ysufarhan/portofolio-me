@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Fuzzy Logic Controller on Robot Line Follower – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="Implementation of Fuzzy Logic Controller on a vision-based robot line follower using Raspberry Pi 5 and OpenCV.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">Implementation of Fuzzy Logic Controller on Robot Line Follower Based on
+                    Computer Vision | Raspberry Pi 5, OpenCV, Python</h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">Fuzzy Logic Line Follower</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-fuzzylogic.png" alt="Fuzzy Logic Line Follower"
+                    class="project-hero-img" data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Designed a vision-based navigation system using Raspberry Pi 5 with Computer Vision algorithms
+                        for real-time track detection. Implemented a Fuzzy Logic Controller to process visual data
+                        and dynamically adjust motor speed, resulting in smoother trajectory tracking compared to
+                        conventional binary control.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Conventional line follower robots use infrared binary sensors that provide limited resolution —
+                        either "on line" or "off line." This results in jerky movement, poor curve handling, and
+                        inability to adapt to varying track widths or intersections. A vision-based approach provides
+                        richer spatial information for more intelligent navigation.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Engineering Approach</h3>
+                    <p>The system uses a Pi Camera module to capture frames of the track ahead. OpenCV processes each
+                        frame to extract the line position through color thresholding and contour detection. The error
+                        (deviation from center) and its rate of change are fed into a Fuzzy Logic Controller that
+                        computes differential motor speed outputs.</p>
+                    <p>The Fuzzy Logic approach was chosen over PID for its ability to handle non-linear dynamics and
+                        uncertain environments without requiring precise mathematical modeling of the system, resulting
+                        in smoother trajectory tracking compared to conventional binary control.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>Raspberry Pi 5 as the central processing unit</li>
+                        <li>Pi Camera module for real-time frame capture</li>
+                        <li>OpenCV for image processing and line detection</li>
+                        <li>Fuzzy Logic Controller with error and delta-error inputs</li>
+                        <li>L298N motor driver for differential speed control</li>
+                        <li>DC motors for left/right wheel actuation</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Implementation Details</h3>
+                    <p>The fuzzy inference system uses Mamdani-type rules with triangular membership functions. Input
+                        variables are the horizontal error (line offset from image center) and the rate of change of
+                        error. Output variables are left and right motor PWM values. The rule base consists of 25 rules
+                        covering combinations of error magnitude and direction, enabling dynamic motor speed adjustment
+                        for smoother path following.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Minimizing image processing latency for real-time responsiveness</li>
+                        <li>Tuning fuzzy membership functions and rule weights for optimal performance</li>
+                        <li>Handling lighting variation and shadow artifacts on the track</li>
+                        <li>Mechanical alignment of camera FOV with robot's direction of travel</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>Deep learning-based lane detection for complex tracks</li>
+                        <li>Adaptive fuzzy rules that self-tune based on performance feedback</li>
+                        <li>Integration of IMU for heading correction during sharp turns</li>
+                        <li>Competition-grade optimization for speed and accuracy</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">Raspberry Pi 5</span>
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">OpenCV</span>
+                        <span class="tech-tag">Fuzzy Logic</span>
+                        <span class="tech-tag">Computer Vision</span>
+                        <span class="tech-tag">L298N</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

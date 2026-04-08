@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Smart Soil pH Analyzer (PKM Funded) – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="Smart Soil pH Analyzer integrated with Telegram ChatBot for real-time agricultural land monitoring, funded by Belmawa PKM.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">Smart Soil pH Analyzer (PKM Funded) | ESP32, Sensor pH, IoT, Telegram Bot
+                </h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">Soil pH Analyzer</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-soilph.png" alt="Smart Soil pH Analyzer" class="project-hero-img"
+                    data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Developed an integrated soil pH analysis tool with a Telegram ChatBot for real-time agricultural
+                        land condition monitoring. Designed an IoT-based sensor data transmission architecture funded
+                        by a Belmawa PKM grant, enabling farmers to monitor and make accurate fertilization decisions
+                        remotely.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Soil pH is a critical factor affecting crop nutrient absorption and yield. Traditional
+                        laboratory-based soil testing is expensive, time-consuming, and inaccessible to smallholder
+                        farmers. A portable, affordable, and accurate pH measurement tool integrated with a
+                        communication platform provides farmers with real-time soil data for better fertilization
+                        decisions from a distance.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Research & Engineering Approach</h3>
+                    <p>The project followed a structured research methodology: field surveys to establish requirements,
+                        literature review of soil sensing technologies, prototype design using ESP32 and a commercial pH
+                        sensor module, calibration against reference solutions, and field testing for validation.
+                        A Telegram Bot was integrated as the user interface, allowing farmers to receive soil pH
+                        readings and fertilization recommendations directly on their mobile devices.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>ESP32 microcontroller for ADC reading and data processing</li>
+                        <li>Analog pH sensor module with BNC connector</li>
+                        <li>IoT-based sensor data transmission architecture</li>
+                        <li>Telegram Bot API for real-time data delivery to farmers</li>
+                        <li>LCD display for on-site real-time pH readout</li>
+                        <li>Calibration routine using pH 4.0 and pH 7.0 buffer solutions</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Achieving consistent ADC readings from the pH sensor on ESP32</li>
+                        <li>Calibration drift over time requiring periodic recalibration</li>
+                        <li>Integrating Telegram Bot API with ESP32 for reliable message delivery</li>
+                        <li>Understanding the electrochemistry behind pH measurement</li>
+                        <li>Managing a student research team and meeting PKM proposal requirements</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>Integration of GPS for geo-tagged soil measurements</li>
+                        <li>Cloud-connected dashboard for historical data tracking</li>
+                        <li>Multi-sensor probe (NPK, moisture, EC) for comprehensive soil analysis</li>
+                        <li>Machine learning for soil type classification and fertilizer recommendation</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">ESP32</span>
+                        <span class="tech-tag">pH Sensor</span>
+                        <span class="tech-tag">IoT</span>
+                        <span class="tech-tag">Telegram Bot</span>
+                        <span class="tech-tag">Arduino IDE</span>
+                        <span class="tech-tag">Embedded Prototyping</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

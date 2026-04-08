@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Industrial Automation Simulation: Milk Production Line – Muhammad Yusuf Farhani</title>
+    <meta name="description"
+        content="Multi-stage milk production line simulation using OpenPLC and Factory IO with Ladder Logic for synchronized mixing, heating, and bottling.">
+    <link href="assets/img/favicon.png" rel="icon">
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="assets/css/main.css" rel="stylesheet">
+</head>
+
+<body class="portfolio-details-page">
+
+    <header id="header" class="header dark-background d-flex flex-column justify-content-center">
+        <i class="header-toggle d-xl-none bi bi-list"></i>
+        <div class="header-container d-flex flex-column align-items-start">
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="index.html#hero"><i class="bi bi-house navicon"></i>Home</a></li>
+                    <li><a href="index.html#about"><i class="bi bi-person navicon"></i> About</a></li>
+                    <li><a href="index.html#resume"><i class="bi bi-file-earmark-text navicon"></i> Resume</a></li>
+                    <li><a href="index.html#portfolio" class="active"><i class="bi bi-images navicon"></i> Projects</a>
+                    </li>
+                    <li><a href="index.html#skills"><i class="bi bi-gear navicon"></i> Skills</a></li>
+                    <li><a href="index.html#contact"><i class="bi bi-envelope navicon"></i> Contact</a></li>
+                </ul>
+            </nav>
+            <div class="social-links text-center">
+                <a href="https://linkedin.com/in/myusuffarhani" class="linkedin" target="_blank"><i
+                        class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="page-title dark-background">
+            <div class="container d-lg-flex justify-content-between align-items-center">
+                <h1 class="mb-2 mb-lg-0">Industrial Automation Simulation: Milk Production Line | OpenPLC, Factory IO,
+                    PLC</h1>
+                <nav class="breadcrumbs">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#portfolio">Projects</a></li>
+                        <li class="current">Milk Production Line</li>
+                    </ol>
+                </nav>
+            </div>
+        </div>
+
+        <section class="project-detail-section section">
+            <div class="container" data-aos="fade-up">
+
+                <img src="assets/img/portfolio/thumb-plc.png" alt="Industrial Automation Milk Production Line"
+                    class="project-hero-img" data-aos="fade-up">
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Project Overview</h3>
+                    <p>Designed and simulated a multi-stage production line using OpenPLC and Factory IO with Ladder
+                        Logic for synchronized mixing, heating, and bottling processes. Developed a weight-based
+                        quality control system and safety interlock for automated rejection of defective products
+                        in a virtual factory environment.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Background & Problem Statement</h3>
+                    <p>Modern industrial production lines require precise synchronization between multiple stages
+                        to maintain product quality and production efficiency. In milk processing, the mixing, heating,
+                        and bottling stages must be carefully coordinated to ensure proper pasteurization, consistent
+                        product quality, and safe operation. Simulating these processes in a virtual environment
+                        allows for testing and optimization before deployment on real hardware.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Engineering Approach</h3>
+                    <p>The production line was modeled in Factory IO to create a realistic virtual factory environment.
+                        OpenPLC was used as the PLC runtime, programmed with Ladder Logic to control the sequential
+                        operations of mixing, heating, and bottling. A weight-based quality control station was
+                        integrated to automatically detect and reject products that fall outside acceptable weight
+                        tolerances. Safety interlock mechanisms were implemented to prevent hazardous conditions
+                        during operation.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>System Architecture</h3>
+                    <ul>
+                        <li>Factory IO for 3D virtual factory simulation environment</li>
+                        <li>OpenPLC as the PLC runtime for process control</li>
+                        <li>Ladder Logic programming for sequential process control</li>
+                        <li>Mixing station with level sensors and agitator control</li>
+                        <li>Heating station with temperature monitoring and control</li>
+                        <li>Bottling station with fill level control</li>
+                        <li>Weight-based quality control and defective product rejection</li>
+                        <li>Safety interlock system for emergency stop and hazard prevention</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Implementation Details</h3>
+                    <p>The Ladder Logic program was structured with separate subroutines for each production stage.
+                        Timers and counters were used to coordinate the sequential flow of products through the line.
+                        The quality control system uses a weight sensor to measure each filled bottle, comparing the
+                        reading against set-point tolerances and triggering a pneumatic actuator to reject defective
+                        products. The safety interlock system monitors all critical parameters and initiates an
+                        orderly shutdown if any parameter exceeds safe limits.</p>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Challenges & Learning</h3>
+                    <ul>
+                        <li>Synchronizing multi-stage processes with proper timing sequences</li>
+                        <li>Implementing robust safety interlock logic for all operating scenarios</li>
+                        <li>Configuring communication between OpenPLC and Factory IO</li>
+                        <li>Designing quality control logic with appropriate tolerance thresholds</li>
+                        <li>Understanding industrial automation standards and best practices</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Future Improvements</h3>
+                    <ul>
+                        <li>SCADA integration for supervisory monitoring and data logging</li>
+                        <li>HMI development for operator interface</li>
+                        <li>PID control for precise temperature regulation in heating stage</li>
+                        <li>Statistical process control (SPC) for production quality trends</li>
+                    </ul>
+                </div>
+
+                <div class="detail-block" data-aos="fade-up">
+                    <h3>Tech Stack</h3>
+                    <div class="tech-stack-tags">
+                        <span class="tech-tag">OpenPLC</span>
+                        <span class="tech-tag">Factory IO</span>
+                        <span class="tech-tag">PLC</span>
+                        <span class="tech-tag">Ladder Logic</span>
+                        <span class="tech-tag">Industrial Automation</span>
+                        <span class="tech-tag">Quality Control</span>
+                    </div>
+                </div>
+
+                <a href="index.html#portfolio" class="back-to-projects"><i class="bi bi-arrow-left"></i> Back to
+                    Projects</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer" class="footer position-relative">
+        <div class="container">
+            <div class="copyright text-center">
+                <p>© <span>Copyright</span> <strong class="px-1 sitename">Muhammad Yusuf Farhani</strong> <span>All
+                        Rights Reserved</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+            class="bi bi-arrow-up-short"></i></a>
+    <div id="preloader"></div>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
